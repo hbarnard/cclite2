@@ -1,8 +1,8 @@
-Cclite2 February 2026
+Cclite2 November 2026
 
 Package release on 30th November 2026: SMS, QR. rough NFC and draft templates for FR,DE,ES, and ZH. Fairly smooth 15 minute Q&A install.
 
-*Development code, package(s) are on sourceforge at https://sourceforge.net/projects/cclite2/ this is just a placeholder to redirect folks.*
+*Development code, package(s) are on sourceforge at https://sourceforge.net/projects/cclite2/ this is just a placeholder to redirect folks.* When Msoft bought this, we left.
 
 This the second version of Cclite, based on Mojolicious, Postgresql and a native RESTful interface. 
 It's designed as an engine rather than a web application, but an html interface is still provided.
